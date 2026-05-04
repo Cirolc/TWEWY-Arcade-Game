@@ -74,9 +74,17 @@ mouse_filter = 2
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_4c57u")
 
-[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1901988135]
+[node name="Middle" type="Sprite2D" parent="." unique_id=1901988135]
 position = Vector2(640, 358)
 scale = Vector2(0.008, 1)
+texture = ExtResource("3_efrdq")
+
+[node name="Top" type="Sprite2D" parent="." unique_id=894290387]
+position = Vector2(34, 361)
+texture = ExtResource("2_uvv5n")
+
+[node name="Bottom" type="Sprite2D" parent="." unique_id=52104955]
+position = Vector2(1246, 358)
 texture = ExtResource("3_efrdq")
 
 [node name="Normal" type="ColorRect" parent="." unique_id=1576721258]
@@ -125,6 +133,10 @@ offset_right = 1850.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="YHP" type="Sprite2D" parent="Normal" unique_id=1004348007]
+position = Vector2(454, 20)
+texture = ExtResource("4_efrdq")
 
 [node name="Boss" type="ColorRect" parent="." unique_id=1334272832]
 offset_left = 190.0
@@ -204,18 +216,6 @@ offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=894290387]
-position = Vector2(34, 361)
-texture = ExtResource("2_uvv5n")
-
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=52104955]
-position = Vector2(1246, 358)
-texture = ExtResource("3_efrdq")
-
-[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1004348007]
-position = Vector2(640, 20)
-texture = ExtResource("4_efrdq")
-
-[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1578846444]
-position = Vector2(640, 700)
+[node name="BHP" type="Sprite2D" parent="Boss" unique_id=1578846444]
+position = Vector2(450, 20)
 texture = ExtResource("5_jhas7")
