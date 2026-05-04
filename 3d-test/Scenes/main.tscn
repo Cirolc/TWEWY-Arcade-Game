@@ -9,7 +9,7 @@
 [ext_resource type="Script" uid="uid://bqisnggka4pgr" path="res://Code/marker.gd" id="6_7mycd"]
 [ext_resource type="Texture2D" uid="uid://d4ahnc7x67tmg" path="res://Art/Partner_bg.png" id="7_ynf5e"]
 [ext_resource type="PackedScene" uid="uid://w0sjdueffrmj" path="res://Scenes/Mis.tscn" id="8_5vw27"]
-[ext_resource type="AudioStream" uid="uid://pcvrnxr0tdbh" path="res://Music/The-One-Star.mp3" id="9_hptm8"]
+[ext_resource type="AudioStream" uid="uid://cl81hlafdjx15" path="res://Music/Long-Dream.mp3" id="9_hptm8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7dm0k"]
 size = Vector3(21, 2, 20)
