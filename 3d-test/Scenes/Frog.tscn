@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://bjxhw2bi5ra4b"]
+
+[ext_resource type="Script" uid="uid://cm27lyl7v0246" path="res://Code/frog.gd" id="1_evecu"]
+[ext_resource type="Texture2D" uid="uid://724qbai4n6sq" path="res://Art/Frog.png" id="1_qcssi"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qcssi"]
+
+[sub_resource type="Animation" id="Animation_evecu"]
+resource_name = "Blink"
+length = 0.5
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083333336, 0.20000002),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 2), Vector2i(1, 2), Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_b2kjn"]
+resource_name = "Croak"
+length = 0.4666683576719835
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10000001, 0.2, 0.3, 0.36666667, 0.4166667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0), Vector2i(2, 0), Vector2i(1, 0), Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_sqyq2"]
+resource_name = "Idle"
+length = 0.03333666840530932
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qcssi"]
+resource_name = "Jump"
+length = 0.55
+loop_mode = 1
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.083333336, 0.16666667, 0.28333336, 0.38333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(5, 0), Vector2i(6, 0), Vector2i(7, 0), Vector2i(8, 0), Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_peq77"]
+resource_name = "Land"
+length = 1.4666667
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10000001, 0.40000004, 0.5166667, 0.78333336, 0.8833334, 1, 1.3166667, 1.3666668, 1.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(4, 1), Vector2i(5, 1), Vector2i(6, 1), Vector2i(3, 1), Vector2i(7, 1), Vector2i(8, 1), Vector2i(9, 1), Vector2i(0, 1), Vector2i(8, 0), Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_dlqxu"]
+resource_name = "Leap"
+length = 0.8666683785336092
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.050000004, 0.116666675, 0.21666668, 0.65000004, 0.73333335, 0.78333336, 0.85),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(3, 1), Vector2i(8, 2), Vector2i(7, 0), Vector2i(8, 0), Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_g7v6p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Static/Sprite3D:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_evecu"]
+_data = {
+&"Blink": SubResource("Animation_evecu"),
+&"Croak": SubResource("Animation_b2kjn"),
+&"Idle": SubResource("Animation_sqyq2"),
+&"Jump": SubResource("Animation_qcssi"),
+&"Land": SubResource("Animation_peq77"),
+&"Leap": SubResource("Animation_dlqxu"),
+&"RESET": SubResource("Animation_g7v6p")
+}
+
+[node name="Frog" type="CharacterBody3D" unique_id=632341336 groups=["mob"]]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_evecu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=207015654]
+shape = SubResource("SphereShape3D_qcssi")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1192823642]
+libraries/ = SubResource("AnimationLibrary_evecu")
+
+[node name="Static" type="Sprite3D" parent="." unique_id=462329734]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0.3, -0.2)
+
+[node name="Sprite3D" type="Sprite3D" parent="Static" unique_id=343032339]
+transform = Transform3D(-1.3113416e-07, 0, 2.9999998, 0, 2.9999998, 0, -3, 0, -1.3113416e-07, 0, 0, 0)
+texture = ExtResource("1_qcssi")
+hframes = 10
+vframes = 3

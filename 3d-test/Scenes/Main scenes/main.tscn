@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://x58h8kr2aifu"]
+
+[ext_resource type="Script" uid="uid://o6mt31p4euoj" path="res://Code/main.gd" id="1_hkf22"]
+[ext_resource type="PackedScene" uid="uid://bpv6ut6k3gq1p" path="res://Scenes/Slash.tscn" id="2_nmqtf"]
+[ext_resource type="PackedScene" uid="uid://bjxhw2bi5ra4b" path="res://Scenes/Frog.tscn" id="3_rff71"]
+[ext_resource type="PackedScene" uid="uid://b487ku7qfvd2d" path="res://Scenes/Player.tscn" id="4_f7l5h"]
+[ext_resource type="Texture2D" uid="uid://c3rku4ehrjuxr" path="res://Art/Neku_bg.png" id="5_myeir"]
+[ext_resource type="Texture2D" uid="uid://fryd6mqc1r6g" path="res://Art/stoplight.png" id="6_yfuqf"]
+[ext_resource type="PackedScene" uid="uid://cfunn61g83r45" path="res://Scenes/Marker.tscn" id="7_hd044"]
+[ext_resource type="Script" uid="uid://bqisnggka4pgr" path="res://Code/marker.gd" id="8_b6yaf"]
+[ext_resource type="Texture2D" uid="uid://d4ahnc7x67tmg" path="res://Art/Partner_bg.png" id="9_l5jjb"]
+[ext_resource type="PackedScene" uid="uid://dsn2cymyld1al" path="res://Scenes/Partner.tscn" id="10_wnqqo"]
+[ext_resource type="AudioStream" uid="uid://pcvrnxr0tdbh" path="res://Music/Normal/The-One-Star.mp3" id="11_wk881"]
+[ext_resource type="PackedScene" uid="uid://w0sjdueffrmj" path="res://Scenes/Mis.tscn" id="12_yq5ms"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7dm0k"]
+size = Vector3(21, 2, 20)
+
+[sub_resource type="Animation" id="Animation_d1ilt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6iyac"]
+resource_name = "ye"
+length = 0.8500017109977082
+loop_mode = 1
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.28333333, 0.56666666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fdnlq"]
+_data = {
+&"RESET": SubResource("Animation_d1ilt"),
+&"ye": SubResource("Animation_6iyac")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hptm8"]
+size = Vector3(1, 8, 3.8665009)
+
+[node name="Node" type="Node" unique_id=1117713365]
+script = ExtResource("1_hkf22")
+slh = ExtResource("2_nmqtf")
+frg = ExtResource("3_rff71")
+
+[node name="Player" parent="." unique_id=1469410769 instance=ExtResource("4_f7l5h")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.8, 0)
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1106271651]
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=32749714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+shape = SubResource("BoxShape3D_7dm0k")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1787217089]
+transform = Transform3D(1, 0, 0, 0, 0.49999994, 0.86602545, 0, -0.86602545, 0.49999994, 0, 10, 5)
+shadow_enabled = true
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1590895208]
+transform = Transform3D(3.25, 0, 0, 0, 2.298097, 2.298097, 0, -2.298097, 2.298097, 0, -8, -11.2)
+layers = 512
+texture = ExtResource("5_myeir")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Sprite3D" unique_id=890486643]
+transform = Transform3D(1, 0, 0, 0, 1.0000005, 0, 0, 0, 1, 0, 1.1920929e-07, 5.8336334)
+layers = 512
+texture = ExtResource("6_yfuqf")
+
+[node name="Marker" parent="." unique_id=1243841968 instance=ExtResource("7_hd044")]
+script = ExtResource("8_b6yaf")
+
+[node name="Top" type="Node3D" parent="." unique_id=1835917326]
+transform = Transform3D(-4.3711385e-08, 1, 0, -0.7071067, -3.090862e-08, 0.7071067, 0.7071067, 3.090862e-08, 0.7071067, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Top" unique_id=842744010]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 40)
+h_offset = -2.5
+projection = 1
+size = 8.0
+
+[node name="Topper" type="Node3D" parent="Top/Camera3D" unique_id=1213486611]
+transform = Transform3D(-3.0908616e-08, -0.7071068, 0.7071068, 0.99999994, -4.3711392e-08, 0, 3.0908616e-08, 0.7071068, 0.7071068, -4, 0, -18.485)
+
+[node name="Sprite3D" type="Sprite3D" parent="Top/Camera3D/Topper" unique_id=801806679]
+transform = Transform3D(2.78, 0, 0, 0, 1.965757, 1.965757, 0, -1.965757, 1.965757, 0, -8, -10)
+offset = Vector2(0, 2)
+texture = ExtResource("9_l5jjb")
+hframes = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Top/Camera3D/Topper/Sprite3D" unique_id=2082088778]
+libraries/ = SubResource("AnimationLibrary_fdnlq")
+
+[node name="Partner" parent="Top/Camera3D/Topper" unique_id=2069743374 instance=ExtResource("10_wnqqo")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Top/Camera3D/Topper" unique_id=1474055373]
+transform = Transform3D(-4.371139e-08, -1, 0, 0.9999999, -4.3711385e-08, 0, 2.1175824e-22, 0, 0.9999999, 0, -1.4, -1.208)
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Top/Camera3D/Topper/StaticBody3D" unique_id=555159058]
+transform = Transform3D(0.9999936, -2.952833e-23, -5.0821977e-21, -1.9539925e-13, 1, -1.9539925e-13, -5.206409e-21, 0, 0.9999936, 0, -1.4210855e-13, -0.055778503)
+shape = SubResource("BoxShape3D_hptm8")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1121132303]
+stream = ExtResource("11_wk881")
+autoplay = true
+
+[node name="Mis" parent="." unique_id=1413090859 instance=ExtResource("12_yq5ms")]
+
+[connection signal="NekuDamage" from="Player" to="Mis" method="_on_player_neku_damage"]
+[connection signal="input_event" from="Floor" to="." method="_on_floor_input_event"]
+[connection signal="dodged" from="Marker" to="Player" method="_on_marker_dodged"]
+[connection signal="moved" from="Marker" to="Player" method="_on_marker_moved"]
+[connection signal="PartnerDamage" from="Top/Camera3D/Topper/Partner" to="Mis" method="_on_partner_partner_damage"]
+[connection signal="GameOver" from="Mis" to="Player" method="_on_mis_game_over"]
+[connection signal="GameOver" from="Mis" to="Top/Camera3D/Topper/Partner" method="_on_mis_game_over"]
+[connection signal="Nekuhurt" from="Mis" to="Player" method="_on_mis_nekuhurt"]
+[connection signal="Partnerhurt" from="Mis" to="Top/Camera3D/Topper/Partner" method="_on_mis_partnerhurt"]

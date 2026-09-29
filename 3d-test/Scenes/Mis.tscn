@@ -1,10 +1,91 @@
 [gd_scene format=3 uid="uid://w0sjdueffrmj"]
 
 [ext_resource type="Script" uid="uid://bs23y7kjun1yf" path="res://Code/mis.gd" id="1_cpukq"]
+[ext_resource type="Texture2D" uid="uid://5y3frj1qbpu7" path="res://Art/Getready.png" id="2_5r8q1"]
+[ext_resource type="Texture2D" uid="uid://br5plfoejyrm3" path="res://Art/Static.png" id="2_njito"]
 [ext_resource type="Texture2D" uid="uid://c2myyc65tbwl2" path="res://Art/Top.png" id="2_uvv5n"]
 [ext_resource type="Texture2D" uid="uid://dspro0e18gplt" path="res://Art/Bottom.png" id="3_efrdq"]
+[ext_resource type="Texture2D" uid="uid://qnsqf2faumdk" path="res://Art/GameOver.png" id="3_g1guc"]
 [ext_resource type="Texture2D" uid="uid://baqle0e3blctj" path="res://Art/Hp_bar.png" id="4_efrdq"]
 [ext_resource type="Texture2D" uid="uid://g4gn810uwjlm" path="res://Art/Boss_Hp_bar.png" id="5_jhas7"]
+[ext_resource type="Texture2D" uid="uid://c225qdhtlg08x" path="res://Art/Off.png" id="9_oyd72"]
+
+[sub_resource type="Animation" id="Animation_oyd72"]
+resource_name = "GameOver"
+length = 4.55
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mis/Off/Static:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.2166667, 2.2166667, 2.2333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mis/Off/GameOver1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6333334, 1.2166667),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(370, 989), Vector2(370, 989), Vector2(370, 360)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Mis/Off/GameOver2:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6333334, 1.2166667),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(947, -268.5), Vector2(947, -268.5), Vector2(947, 360)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Mis/Off/TV:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 4.233333, 4.2833333, 4.366667, 4.45, 4.5333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Mis/Off/Black:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 4.2166667, 4.2333336),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Mis/Off/White:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.2833333, 4.2166667, 4.2333336, 4.55),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_272bh"]
 length = 0.001
@@ -19,6 +100,102 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mis/Start1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(933, -209)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Mis/Start2:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(347, 929)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Mis/Off/Static:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Mis/Off/GameOver1:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(370, 989)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Mis/Off/GameOver2:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(947, -268.5)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Mis/Off/TV:frame")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Mis/Off/Black:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Mis/Off/White:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_5vw27"]
@@ -38,8 +215,8 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_kek77"]
 resource_name = "start"
-length = 0.2834
-step = 0.0167
+length = 5.383333
+step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -47,21 +224,128 @@ tracks/0/path = NodePath("Mis/ColorRect:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.28333333),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.2839, 4.9333334, 4.9500003, 5.3833337),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.9019608), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mis/Start1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.3000002, 2.7333336, 4.9833336, 5.283334),
+"transitions": PackedFloat32Array(1, 0.5, 1, 1, 1),
+"update": 0,
+"values": [Vector2(933, -209), Vector2(933, -209), Vector2(933, 360), Vector2(933, 360), Vector2(933.00006, 929)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Mis/Start2:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2.3000002, 2.7333336, 4.9833336, 5.283334),
+"transitions": PackedFloat32Array(1, 0.5, 1, 1, 1),
+"update": 0,
+"values": [Vector2(347, 929), Vector2(347, 929), Vector2(347, 360), Vector2(347, 360), Vector2(347.00003, -209.00002)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Mis/Off/Static:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4c57u"]
 _data = {
+&"GameOver": SubResource("Animation_oyd72"),
 &"RESET": SubResource("Animation_272bh"),
 &"end": SubResource("Animation_5vw27"),
 &"start": SubResource("Animation_kek77")
 }
 
+[sub_resource type="Animation" id="Animation_5r8q1"]
+resource_name = "Blink"
+length = 0.7333350382464007
+loop_mode = 1
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Normal/YHP:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18333334, 0.36666667, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(0, 0), Vector2i(0, 1), Vector2i(0, 2), Vector2i(0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_njito"]
+resource_name = "Fine"
+length = 0.01666833420265466
+loop_mode = 1
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Normal/YHP:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_g1guc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Normal/YHP:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oyd72"]
+_data = {
+&"Blink": SubResource("Animation_5r8q1"),
+&"Fine": SubResource("Animation_njito"),
+&"RESET": SubResource("Animation_g1guc")
+}
+
 [node name="Mis" type="Node" unique_id=1413090859]
 script = ExtResource("1_cpukq")
+
+[node name="Start1" type="Sprite2D" parent="." unique_id=95898418]
+position = Vector2(933, -209)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+texture = ExtResource("2_5r8q1")
+
+[node name="Start2" type="Sprite2D" parent="." unique_id=345120865]
+position = Vector2(347, 929)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+texture = ExtResource("2_5r8q1")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=120110126]
 offset_left = -117.0
@@ -69,82 +353,178 @@ offset_top = -57.0
 offset_right = 1420.0
 offset_bottom = 808.0
 mouse_filter = 2
+color = Color(1, 1, 1, 0.90196085)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=389922306]
+[node name="Back" type="AnimationPlayer" parent="." unique_id=389922306]
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_4c57u")
 
 [node name="Middle" type="Sprite2D" parent="." unique_id=1901988135]
 position = Vector2(640, 358)
-scale = Vector2(0.008, 1)
-texture = ExtResource("3_efrdq")
-
-[node name="Top" type="Sprite2D" parent="." unique_id=894290387]
-position = Vector2(34, 361)
-texture = ExtResource("2_uvv5n")
-
-[node name="Bottom" type="Sprite2D" parent="." unique_id=52104955]
-position = Vector2(1246, 358)
+scale = Vector2(0.424, 1)
 texture = ExtResource("3_efrdq")
 
 [node name="Normal" type="ColorRect" parent="." unique_id=1576721258]
-offset_left = 186.0
-offset_right = 1099.0
+offset_left = 146.0
+offset_right = 1134.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0, 1, 0, 1)
 
+[node name="N" type="ColorRect" parent="Normal" unique_id=764601673]
+layout_mode = 0
+offset_right = 988.0
+offset_bottom = 9.0
+color = Color(0, 0.75, 0, 1)
+
+[node name="N2" type="ColorRect" parent="Normal" unique_id=234502101]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 988.0
+offset_bottom = 40.0
+color = Color(0, 0.75, 0, 1)
+
 [node name="Up" type="Control" parent="Normal" unique_id=170429631]
 anchors_preset = 0
-offset_right = 40.0
+offset_left = 3.0
+offset_right = 43.0
 offset_bottom = 40.0
 
 [node name="Damage" type="ColorRect" parent="Normal/Up" unique_id=611254950]
 layout_mode = 0
-offset_left = -1003.0
-offset_right = 13.0
+offset_left = -1351.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Normal/Up/Damage" unique_id=1414466451]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 1351.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Normal/Up/Damage" unique_id=1824869724]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1351.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Missing" type="ColorRect" parent="Normal/Up" unique_id=1325485874]
 layout_mode = 0
-offset_left = -999.0
-offset_right = 13.0
+offset_left = -1352.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
 
+[node name="M" type="ColorRect" parent="Normal/Up/Missing" unique_id=1167974018]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1352.0
+offset_bottom = 38.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="M2" type="ColorRect" parent="Normal/Up/Missing" unique_id=1800492797]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 1352.0
+offset_bottom = 9.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
 [node name="Down" type="Control" parent="Normal" unique_id=1761236733]
 anchors_preset = 0
-offset_right = 40.0
+offset_left = -14.0
+offset_right = 26.0
 offset_bottom = 40.0
 
 [node name="Damage" type="ColorRect" parent="Normal/Down" unique_id=303785539]
 layout_mode = 0
-offset_left = 895.0
-offset_right = 1911.0
+offset_left = 999.0
+offset_right = 2093.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Normal/Down/Damage" unique_id=966899438]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 1351.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Normal/Down/Damage" unique_id=1664088845]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1351.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Missing" type="ColorRect" parent="Normal/Down" unique_id=2014741373]
 layout_mode = 0
-offset_left = 895.0
-offset_right = 1850.0
+offset_left = 999.0
+offset_right = 2100.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
 
+[node name="M" type="ColorRect" parent="Normal/Down/Missing" unique_id=673436866]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1352.0
+offset_bottom = 38.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="M2" type="ColorRect" parent="Normal/Down/Missing" unique_id=887276792]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 1352.0
+offset_bottom = 9.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="BG1" type="Sprite2D" parent="Normal" unique_id=861720718]
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
+position = Vector2(-46.5, -79.5)
+scale = Vector2(0.372, 0.3144737)
+texture = ExtResource("2_uvv5n")
+
+[node name="BG2" type="Sprite2D" parent="Normal" unique_id=1202701879]
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
+position = Vector2(1033, -82.00001)
+scale = Vector2(0.344, 0.3210526)
+texture = ExtResource("2_uvv5n")
+
 [node name="YHP" type="Sprite2D" parent="Normal" unique_id=1004348007]
-position = Vector2(454, 20)
+position = Vector2(494, 20)
 texture = ExtResource("4_efrdq")
+vframes = 3
+
+[node name="Bar" type="AnimationPlayer" parent="Normal" unique_id=235319468]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_oyd72")
 
 [node name="Boss" type="ColorRect" parent="." unique_id=1334272832]
-offset_left = 190.0
+offset_left = 127.0
 offset_top = 680.0
-offset_right = 1094.0
+offset_right = 1151.0
 offset_bottom = 720.0
 mouse_filter = 2
 color = Color(1, 1, 0, 1)
+
+[node name="B" type="ColorRect" parent="Boss" unique_id=1669909751]
+layout_mode = 0
+offset_right = 1011.0
+offset_bottom = 9.0
+color = Color(0.75, 0.75, 0, 1)
+
+[node name="B2" type="ColorRect" parent="Boss" unique_id=153644441]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1011.0
+offset_bottom = 40.0
+color = Color(0.75, 0.75, 0, 1)
 
 [node name="Up" type="Control" parent="Boss" unique_id=591910863]
 anchors_preset = 0
@@ -153,33 +533,98 @@ offset_bottom = 40.0
 
 [node name="Damage" type="ColorRect" parent="Boss/Up" unique_id=319665047]
 layout_mode = 0
-offset_left = -1007.0
-offset_right = 9.0
+offset_left = -1411.0
+offset_right = 19.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Boss/Up/Damage" unique_id=1912742422]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 1.0
+offset_right = 1430.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Boss/Up/Damage" unique_id=146418763]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 31.0
+offset_right = 1430.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Normal" type="ColorRect" parent="Boss/Up" unique_id=929660939]
 layout_mode = 0
-offset_left = -904.0
-offset_right = 9.0
+offset_left = -1416.0
+offset_right = 19.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0, 1, 0, 1)
 
+[node name="N" type="ColorRect" parent="Boss/Up/Normal" unique_id=1952952703]
+layout_mode = 0
+offset_left = 447.0
+offset_right = 1435.0
+offset_bottom = 9.0
+color = Color(0, 0.75, 0, 1)
+
+[node name="N2" type="ColorRect" parent="Boss/Up/Normal" unique_id=208852763]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 31.0
+offset_right = 1435.0
+offset_bottom = 40.0
+color = Color(0, 0.75, 0, 1)
+
 [node name="Damage2" type="ColorRect" parent="Boss/Up" unique_id=1727099909]
 layout_mode = 0
-offset_left = -1007.0
-offset_right = 9.0
+offset_left = -1376.0
+offset_right = 19.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Boss/Up/Damage2" unique_id=1344378938]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 1.0
+offset_right = 1395.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Boss/Up/Damage2" unique_id=1992607264]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 31.0
+offset_right = 1395.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Missing" type="ColorRect" parent="Boss/Up" unique_id=1381835709]
 layout_mode = 0
-offset_left = -1003.0
-offset_right = 9.0
+offset_left = -1375.0
+offset_right = 19.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="M" type="ColorRect" parent="Boss/Up/Missing" unique_id=1120753236]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 31.0
+offset_right = 1394.0
+offset_bottom = 38.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="M2" type="ColorRect" parent="Boss/Up/Missing" unique_id=1537952040]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 2.0
+offset_right = 1394.0
+offset_bottom = 9.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
 
 [node name="Down" type="Control" parent="Boss" unique_id=618008282]
 anchors_preset = 0
@@ -188,34 +633,172 @@ offset_bottom = 40.0
 
 [node name="Damage" type="ColorRect" parent="Boss/Down" unique_id=792052987]
 layout_mode = 0
-offset_left = 891.0
-offset_right = 1907.0
+offset_left = 1007.0
+offset_right = 2514.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Boss/Down/Damage" unique_id=816915451]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 1351.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Boss/Down/Damage" unique_id=1792843947]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1351.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Normal" type="ColorRect" parent="Boss/Down" unique_id=1834137306]
 layout_mode = 0
-offset_left = 891.0
-offset_right = 1804.0
+offset_left = 1007.0
+offset_right = 2479.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0, 1, 0, 1)
 
+[node name="N" type="ColorRect" parent="Boss/Down/Normal" unique_id=6130603]
+layout_mode = 0
+offset_right = 988.0
+offset_bottom = 9.0
+color = Color(0, 0.75, 0, 1)
+
+[node name="N2" type="ColorRect" parent="Boss/Down/Normal" unique_id=2067578551]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 988.0
+offset_bottom = 40.0
+color = Color(0, 0.75, 0, 1)
+
 [node name="Damage2" type="ColorRect" parent="Boss/Down" unique_id=1223513832]
 layout_mode = 0
-offset_left = 891.0
-offset_right = 1907.0
+offset_left = 1007.0
+offset_right = 2328.0
 offset_bottom = 40.0
 color = Color(1, 0, 0, 1)
 
+[node name="D" type="ColorRect" parent="Boss/Down/Damage2" unique_id=1358277886]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 1351.0
+offset_bottom = 9.0
+color = Color(0.7490196, 0, 0, 1)
+
+[node name="D2" type="ColorRect" parent="Boss/Down/Damage2" unique_id=2029419470]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1351.0
+offset_bottom = 39.0
+color = Color(0.7490196, 0, 0, 1)
+
 [node name="Missing" type="ColorRect" parent="Boss/Down" unique_id=187583308]
 layout_mode = 0
-offset_left = 891.0
-offset_right = 1846.0
+offset_left = 1007.0
+offset_right = 2273.0
 offset_bottom = 40.0
 mouse_filter = 2
 color = Color(0.19607843, 0.19607843, 0.19607843, 1)
 
+[node name="M" type="ColorRect" parent="Boss/Down/Missing" unique_id=593629948]
+layout_mode = 0
+offset_top = 31.0
+offset_right = 1352.0
+offset_bottom = 38.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="M2" type="ColorRect" parent="Boss/Down/Missing" unique_id=167807934]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 1352.0
+offset_bottom = 9.0
+mouse_filter = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="BG1" type="Sprite2D" parent="Boss" unique_id=1616735708]
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
+position = Vector2(-27.750006, 119.750015)
+scale = Vector2(0.37399995, 0.31513155)
+texture = ExtResource("2_uvv5n")
+
+[node name="BG2" type="Sprite2D" parent="Boss" unique_id=1757320610]
+modulate = Color(0.39215687, 0.39215687, 0.39215687, 1)
+position = Vector2(1050, 122)
+scale = Vector2(0.344, 0.3210526)
+texture = ExtResource("2_uvv5n")
+
 [node name="BHP" type="Sprite2D" parent="Boss" unique_id=1578846444]
-position = Vector2(450, 20)
+position = Vector2(513, 20)
 texture = ExtResource("5_jhas7")
+
+[node name="Top" type="Sprite2D" parent="." unique_id=894290387]
+position = Vector2(-18, 361)
+texture = ExtResource("2_uvv5n")
+
+[node name="Bottom" type="Sprite2D" parent="." unique_id=52104955]
+position = Vector2(1298, 358)
+texture = ExtResource("3_efrdq")
+
+[node name="Off" type="Node2D" parent="." unique_id=1333535912]
+
+[node name="Static" type="Node2D" parent="Off" unique_id=334461538]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(1, 0)
+
+[node name="Parralax" type="Parallax2D" parent="Off/Static" unique_id=647642347]
+rotation = -1.5707964
+scale = Vector2(2, 2)
+repeat_size = Vector2(0, 646)
+repeat_times = 2
+limit_begin = Vector2(0, 0)
+limit_end = Vector2(1280, 720)
+
+[node name="TextureRect" type="TextureRect" parent="Off/Static/Parralax" unique_id=1642249313]
+texture_repeat = 3
+offset_left = -380.20575
+offset_top = -2.0762634
+offset_right = 12.305206
+offset_bottom = 643.92053
+texture = ExtResource("2_njito")
+stretch_mode = 1
+
+[node name="GameOver1" type="Sprite2D" parent="Off" unique_id=731330340]
+position = Vector2(370, 989)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+texture = ExtResource("3_g1guc")
+
+[node name="GameOver2" type="Sprite2D" parent="Off" unique_id=1747566741]
+position = Vector2(947, -268.5)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+texture = ExtResource("3_g1guc")
+
+[node name="Black" type="ColorRect" parent="Off" unique_id=1080331459]
+modulate = Color(1, 1, 1, 0)
+offset_left = -33.0
+offset_top = -29.0
+offset_right = 1360.0
+offset_bottom = 771.0
+mouse_filter = 2
+mouse_force_pass_scroll_events = false
+color = Color(0, 0, 0, 1)
+
+[node name="TV" type="Sprite2D" parent="Off" unique_id=1242767034]
+position = Vector2(640, 360)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+texture = ExtResource("9_oyd72")
+hframes = 5
+
+[node name="White" type="ColorRect" parent="Off" unique_id=61048136]
+modulate = Color(1, 1, 1, 0)
+offset_left = -145.0
+offset_top = -11.0
+offset_right = 1456.0
+offset_bottom = 777.0
+mouse_filter = 2
+mouse_force_pass_scroll_events = false

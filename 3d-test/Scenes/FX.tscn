@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://5w7ndcj0negp"]
+
+[node name="Node3D" type="Node3D" unique_id=175884736]
+transform = Transform3D(3, 0, 0, 0, 2.1213202, 2.1213202, 0, -2.1213202, 2.1213202, 0, 0, 0)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1208484066]
