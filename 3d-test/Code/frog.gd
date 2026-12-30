@@ -202,8 +202,6 @@ func _physics_process(delta: float) -> void:
 					timer = 88
 					land = true
 					set_collision_layer_value(2, false)
-				else:
-					collision = collision.get_position()
 
 	if $AnimationPlayer.current_animation != "Land" and mode == 0:
 		if direction.x <= global_position[0]:
